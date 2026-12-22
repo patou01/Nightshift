@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Night shift</string>
+    <string name="accessibility_service_description">Renders the Night Shift screen dimmer as a trusted overlay so it does not block taps on protected dialogs (such as 2FA approvals and permission prompts).</string>
+</resources>
